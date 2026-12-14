@@ -1,8 +1,8 @@
 export const GITHUB_REPO = 'dark-hxx/Mica';
 export const GITHUB_RELEASES_URL = `https://github.com/${GITHUB_REPO}/releases`;
 export const GITHUB_LATEST_RELEASE_API = `https://api.github.com/repos/${GITHUB_REPO}/releases/latest`;
-export const FALLBACK_TAG = 'v2.1.1';
-export const FALLBACK_SETUP_SIZE_BYTES = 1368064;
+export const FALLBACK_TAG = 'v2.2.0';
+export const FALLBACK_SETUP_SIZE_BYTES = 1426944;
 
 export type ReleaseAssetKey = 'setup' | 'portable' | 'portableOcr';
 
