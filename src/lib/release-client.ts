@@ -16,9 +16,9 @@ import {
   type ReleaseInfo,
 } from './release';
 
-const CACHE_KEY = 'capgo_latest_release_v1';
+const CACHE_KEY = 'mica_latest_release_v1';
 const CACHE_TTL_MS = 15 * 60 * 1000;
-const COOLDOWN_KEY = 'capgo_release_retry_after';
+const COOLDOWN_KEY = 'mica_release_retry_after';
 const RATE_LIMIT_COOLDOWN_MS = 5 * 60 * 1000;
 const FETCH_TIMEOUT_MS = 5000;
 

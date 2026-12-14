@@ -95,7 +95,7 @@ export default function HeroStage({ lang, initialRelease }: Props) {
               </a>
 
               <a
-                href="https://github.com/dark-hxx/CapGo"
+                href="https://github.com/dark-hxx/Mica"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1 px-2.5 py-2 text-sm font-semibold text-[var(--muted)] hover:text-[var(--ink)] transition-colors"
@@ -123,7 +123,7 @@ export default function HeroStage({ lang, initialRelease }: Props) {
             </div>
           </div>
 
-          {/* Right Column: Interactive Dark-Bezel CapGo Studio Showcase */}
+          {/* Right Column: Interactive Dark-Bezel Mica Studio Showcase */}
           <div className="lg:col-span-7 min-w-0">
             <div className="rounded-2xl bg-[#0F172A] border border-slate-800 shadow-[0_24px_64px_rgba(15,23,42,0.18)] overflow-hidden text-slate-100">
               {/* Studio Header + Live Interactive Mode Switcher */}
@@ -165,7 +165,7 @@ export default function HeroStage({ lang, initialRelease }: Props) {
                   <div className="flex flex-col justify-between gap-4 flex-1">
                     {/* Viewfinder Corner Bracket Selection Box */}
                     <div className="relative rounded-xl bg-[#131C2E] border border-blue-500/40 p-4 sm:p-5">
-                      {/* Signature CapGo Corner Viewfinder Brackets (NOT handle dots) */}
+                      {/* Signature Mica Corner Viewfinder Brackets (NOT handle dots) */}
                       <span className="pointer-events-none absolute -top-px -left-px w-3.5 h-3.5 border-t-2 border-l-2 border-blue-500 rounded-tl-sm" />
                       <span className="pointer-events-none absolute -top-px -right-px w-3.5 h-3.5 border-t-2 border-r-2 border-blue-500 rounded-tr-sm" />
                       <span className="pointer-events-none absolute -bottom-px -left-px w-3.5 h-3.5 border-b-2 border-l-2 border-blue-500 rounded-bl-sm" />
@@ -234,7 +234,7 @@ export default function HeroStage({ lang, initialRelease }: Props) {
                       </div>
                     </div>
 
-                    {/* Sleek Floating CapGo Toolbar */}
+                    {/* Sleek Floating Mica Toolbar */}
                     <div className="flex flex-wrap items-center justify-between gap-3">
                       <div className="inline-flex items-center gap-1 px-2 py-1.5 rounded-xl bg-[#161B26] border border-slate-800">
                         <span className="w-7 h-7 rounded-lg flex items-center justify-center text-slate-400">
@@ -380,7 +380,7 @@ export default function HeroStage({ lang, initialRelease }: Props) {
                         <span className="text-emerald-400">exit 0</span>
                       </div>
                       <pre className="mt-2.5 text-sky-300 leading-relaxed whitespace-pre-wrap">
-{`$ CapGo.com capture \\
+{`$ Mica.com capture \\
   --window active --privacy --json`}
                       </pre>
                       <pre className="mt-2 text-emerald-300 leading-relaxed whitespace-pre">

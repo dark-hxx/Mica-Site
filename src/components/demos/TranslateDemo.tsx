@@ -72,7 +72,7 @@ export default function TranslateDemo({ lang }: Props) {
             className="rounded-2xl border p-6 sm:p-7 pr-12 sm:pr-14 min-h-[290px] flex flex-col justify-between overflow-hidden shadow-md relative"
             style={{ backgroundColor: 'var(--bg)', borderColor: 'var(--brand)' }}
           >
-            {/* Signature CapGo Corner Viewfinder Brackets */}
+            {/* Signature Mica Corner Viewfinder Brackets */}
             <span className="pointer-events-none absolute -top-px -left-px w-3.5 h-3.5 border-t-2 border-l-2 border-[var(--brand)] rounded-tl-md" />
             <span className="pointer-events-none absolute -top-px -right-px w-3.5 h-3.5 border-t-2 border-r-2 border-[var(--brand)] rounded-tr-md" />
             <span className="pointer-events-none absolute -bottom-px -left-px w-3.5 h-3.5 border-b-2 border-l-2 border-[var(--brand)] rounded-bl-md" />
@@ -126,7 +126,7 @@ export default function TranslateDemo({ lang }: Props) {
           </div>
         </div>
 
-        {/* Right: Faithful CapGo Side Control Card */}
+        {/* Right: Faithful Mica Side Control Card */}
         <div className="lg:col-span-5 min-w-0">
           <div
             className="h-full rounded-2xl border p-5 shadow-md flex flex-col justify-between gap-4"

@@ -1,4 +1,4 @@
-export const GITHUB_REPO = 'dark-hxx/CapGo';
+export const GITHUB_REPO = 'dark-hxx/Mica';
 export const GITHUB_RELEASES_URL = `https://github.com/${GITHUB_REPO}/releases`;
 export const GITHUB_LATEST_RELEASE_API = `https://api.github.com/repos/${GITHUB_REPO}/releases/latest`;
 export const FALLBACK_TAG = 'v2.1.1';
@@ -40,17 +40,17 @@ export function buildFallbackRelease(rawTag: string = FALLBACK_TAG): ReleaseInfo
     version,
     releaseUrl: `${GITHUB_RELEASES_URL}/tag/${tag}`,
     setup: {
-      file: 'CapGo_win_setup_amd64.exe',
-      url: `${GITHUB_RELEASES_URL}/latest/download/CapGo_win_setup_amd64.exe`,
+      file: 'Mica_win_setup_amd64.exe',
+      url: `${GITHUB_RELEASES_URL}/latest/download/Mica_win_setup_amd64.exe`,
       sizeBytes: FALLBACK_SETUP_SIZE_BYTES,
     },
     portable: {
-      file: `CapGo_${version}_portable_x64.exe`,
-      url: `${GITHUB_RELEASES_URL}/download/${tag}/CapGo_${version}_portable_x64.exe`,
+      file: `Mica_${version}_portable_x64.exe`,
+      url: `${GITHUB_RELEASES_URL}/download/${tag}/Mica_${version}_portable_x64.exe`,
     },
     portableOcr: {
-      file: `CapGo_${version}_portable_with_OCR_x64.exe`,
-      url: `${GITHUB_RELEASES_URL}/download/${tag}/CapGo_${version}_portable_with_OCR_x64.exe`,
+      file: `Mica_${version}_portable_with_OCR_x64.exe`,
+      url: `${GITHUB_RELEASES_URL}/download/${tag}/Mica_${version}_portable_with_OCR_x64.exe`,
     },
   };
 }
@@ -113,7 +113,7 @@ export function parseGitHubRelease(data: unknown): ReleaseInfo | null {
   let portableAsset: RawGitHubAsset | undefined;
 
   for (const asset of validAssets) {
-    if (asset.name === 'CapGo_win_setup_amd64.exe') {
+    if (asset.name === 'Mica_win_setup_amd64.exe') {
       setupAsset = asset;
     } else if (!setupAsset && /setup.*\.exe$/i.test(asset.name)) {
       setupAsset = asset;

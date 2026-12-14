@@ -26,7 +26,7 @@ const title = formatDocTitle(lang, release.tag);
         var q = new URLSearchParams(location.search);
         var th = q.get('theme');
         if (th !== 'dark' && th !== 'light') {
-          th = localStorage.getItem('capgo_theme') || 'light';
+          th = localStorage.getItem('mica_theme') || 'light';
         }
         if (th === 'dark') {
           document.documentElement.setAttribute('data-theme', 'dark');

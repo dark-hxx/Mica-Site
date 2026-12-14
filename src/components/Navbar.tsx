@@ -24,10 +24,10 @@ export default function Navbar({ lang, initialRelease }: Props) {
     setDark(next);
     if (next) {
       document.documentElement.setAttribute('data-theme', 'dark');
-      localStorage.setItem('capgo_theme', 'dark');
+      localStorage.setItem('mica_theme', 'dark');
     } else {
       document.documentElement.removeAttribute('data-theme');
-      localStorage.setItem('capgo_theme', 'light');
+      localStorage.setItem('mica_theme', 'light');
     }
   };
 
@@ -45,8 +45,8 @@ export default function Navbar({ lang, initialRelease }: Props) {
       <div className="mx-auto max-w-6xl px-4 sm:px-6 h-15 flex items-center justify-between gap-3 sm:gap-5">
         {/* Left: Brand Identity */}
         <a href={lang === 'en' ? '/en/' : '/'} className="flex items-center gap-2.5 shrink-0">
-          <img src="/logo.svg" alt="CapGo" className="w-7 h-7 rounded-lg" />
-          <span className="font-extrabold text-[17px] tracking-tight text-[var(--ink)]">CapGo</span>
+          <img src="/logo.svg" alt="Mica" className="w-7 h-7 rounded-lg" />
+          <span className="font-extrabold text-[17px] tracking-tight text-[var(--ink)]">Mica</span>
           <span className="hidden sm:inline-flex font-mono-code text-[11px] font-semibold px-1.5 py-0.5 rounded-md border border-[var(--line)] bg-[var(--bg-elev)] text-[var(--muted)]">
             {release.tag}
           </span>
@@ -99,7 +99,7 @@ export default function Navbar({ lang, initialRelease }: Props) {
           </button>
 
           <a
-            href="https://github.com/dark-hxx/CapGo"
+            href="https://github.com/dark-hxx/Mica"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="GitHub"
@@ -140,7 +140,7 @@ export default function Navbar({ lang, initialRelease }: Props) {
           <a href="#privacy-ocr" onClick={() => setMobileOpen(false)} className="py-1 text-[var(--ink)]">{t.ocr}</a>
           <a href="#scroll-record" onClick={() => setMobileOpen(false)} className="py-1 text-[var(--ink)]">{t.scroll}</a>
           <a href="#ai-agent" onClick={() => setMobileOpen(false)} className="py-1 text-[var(--ink)]">{t.agent}</a>
-          <a href="https://github.com/dark-hxx/CapGo" target="_blank" rel="noopener noreferrer" className="py-1 text-[var(--brand)]">
+          <a href="https://github.com/dark-hxx/Mica" target="_blank" rel="noopener noreferrer" className="py-1 text-[var(--brand)]">
             GitHub (MIT)
           </a>
         </div>

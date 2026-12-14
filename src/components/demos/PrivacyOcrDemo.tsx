@@ -16,7 +16,7 @@ export default function PrivacyOcrDemo({ lang, initialRelease }: Props) {
   const [masked, setMasked] = useState(true);
   const [copied, setCopied] = useState(false);
 
-  const mdText = `| Module | Size | Latency |\n| --- | --- | --- |\n| CapGo.exe | 1.0 MB | 1.4 ms |\n| PP-OCRv6  | 12 MB  | 48 ms  |`;
+  const mdText = `| Module | Size | Latency |\n| --- | --- | --- |\n| Mica.exe | 1.0 MB | 1.4 ms |\n| PP-OCRv6  | 12 MB  | 48 ms  |`;
 
   const copyMd = () => {
     if (navigator.clipboard) navigator.clipboard.writeText(mdText).catch(() => {});
@@ -161,7 +161,7 @@ export default function PrivacyOcrDemo({ lang, initialRelease }: Props) {
                   </span>
                   {t.msg3Mid}
                   <span className="relative inline-block px-1 rounded font-mono-code">
-                    demo@capgo.dev
+                    demo@mica.dev
                     <MaskLayer active={masked} />
                   </span>
                 </div>

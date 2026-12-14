@@ -2,7 +2,7 @@ export type Lang = 'zh' | 'en';
 
 export const DICT = {
   zh: {
-    docTitle: 'CapGo {tag} — 毫秒定格，原生之力 | Windows 极速截图、贴图架、录屏、OCR 与 AI Agent 工具',
+    docTitle: 'Mica {tag} — 毫秒定格，原生之力 | Windows 极速截图、贴图架、录屏、OCR 与 AI Agent 工具',
     docDesc: '面向 Windows 10/11 的极速原生截图、顶部贴图架、录屏、本地 PP-OCRv6 译图与 AI Agent 视觉工具。C11 + x86-64 汇编打造，零运行库依赖。',
     nav: {
       features: '标注与贴图',
@@ -26,7 +26,7 @@ export const DICT = {
         { val: '< 2 ms', label: 'DXGI 零拷贝捕获' },
         { val: '100%', label: 'MIT 开源 · 可离线' },
       ],
-      studioTitle: 'CapGo Studio · Windows 11',
+      studioTitle: 'Mica Studio · Windows 11',
       previewTabs: [
         { id: 'capture', label: '框选标注', kbd: 'F1' },
         { id: 'shelf', label: '顶部贴图架', kbd: 'Alt+F3' },
@@ -41,7 +41,7 @@ export const DICT = {
       shelfPreviewNote: '点击卡片放大预览，向下拖出即可作为 PNG 文件插入任意应用',
       cliLeftTitle: '聊天窗口自动脱敏',
       cliStatus: '已自动模糊 2 处头像与手机号',
-      cliRightTitle: 'CapGo.com --json',
+      cliRightTitle: 'Mica.com --json',
     },
     secCapture: {
       eyebrow: '01 / CAPTURE & PIN',
@@ -106,9 +106,9 @@ export const DICT = {
       shelfTitle: '顶部贴图架',
       dragHint: '点击卡片切换预览 · 支持向下拖出 PNG',
       cards: [
-        { id: 'spec', title: 'UI 规范卡', size: '420 × 260', tag: 'PNG', previewHead: 'CapGo 组件间距规范', previewSub: '8px 圆角 · 24px 栅格 · #2563EB' },
-        { id: 'log', title: '构建日志', size: '680 × 310', tag: 'PNG', previewHead: 'CapGo.exe 编译通过', previewSub: '1,015,808 bytes · Zero CRT' },
-        { id: 'color', title: '品牌色板', size: '320 × 220', tag: 'HEX', previewHead: 'CapGo 视觉色彩表', previewSub: '#2563EB · #0F172A · #F5F5F7' },
+        { id: 'spec', title: 'UI 规范卡', size: '420 × 260', tag: 'PNG', previewHead: 'Mica 组件间距规范', previewSub: '8px 圆角 · 24px 栅格 · #2563EB' },
+        { id: 'log', title: '构建日志', size: '680 × 310', tag: 'PNG', previewHead: 'Mica.exe 编译通过', previewSub: '1,015,808 bytes · Zero CRT' },
+        { id: 'color', title: '品牌色板', size: '320 × 220', tag: 'HEX', previewHead: 'Mica 视觉色彩表', previewSub: '#2563EB · #0F172A · #F5F5F7' },
       ],
     },
     scroll: {
@@ -119,13 +119,13 @@ export const DICT = {
       btnDown: '向下滚动 +1 屏',
       btnUp: '回滚裁掉 1 屏',
       seamPill: '接缝 0px 对齐',
-      docHead: 'CapGo 更新记录',
+      docHead: 'Mica 更新记录',
       frames: [
         '1. DXGI 零拷贝与 GDI 回退适配多屏高 DPI',
         '2. 顶部「贴图架」支持直接拖出 PNG 文件',
         '3. 马赛克画笔支持按轨迹涂抹与逐笔撤销',
         '4. PP-OCRv6 斜排/竖排本地识字与译图',
-        '5. CapGo.com 无头 CLI 输出结构化 JSON',
+        '5. Mica.com 无头 CLI 输出结构化 JSON',
       ],
     },
     recordRuler: {
@@ -184,40 +184,40 @@ export const DICT = {
       },
     },
     agent: {
-      eyebrow: '07 / AI AGENT & CAPGO.COM CLI',
-      pill: 'AI AGENT READY · CAPGO.COM CLI',
+      eyebrow: '07 / AI AGENT & MICA.COM CLI',
+      pill: 'AI AGENT READY · MICA.COM CLI',
       title: '不止服务双手，更赋能你的 AI Agent',
       desc: '通过无头命令行提供窗口枚举、无干扰后台滚动长截图、自动隐私打码与带边界框坐标的本地 OCR。内置「首选项 → AI Agent」页一键配置 PATH 并离线安装 SKILL.md。',
       copySkill: '复制 Skill 安装命令',
       copiedSkill: '已复制 ✓',
-      switch1Title: '将 CapGo.com 加入用户 PATH',
-      switch1Sub: '终端与 Agent 可直接调用 CapGo 命令',
+      switch1Title: '将 Mica.com 加入用户 PATH',
+      switch1Sub: '终端与 Agent 可直接调用 Mica 命令',
       switch2Title: '允许命令行无交互采集',
       switch2Sub: '支持静默截屏、隐私打码与 OCR',
       cmds: [
         {
           id: 'capture',
           label: '隐私截图',
-          cmd: '$ CapGo.com capture --window active --privacy --temp --json',
+          cmd: '$ Mica.com capture --window active --privacy --temp --json',
           json: '{\n  "ok": true,\n  "width": 1440,\n  "height": 810,\n  "masked": 6,\n  "path": "C:\\\\Temp\\\\cap_01.png"\n}',
         },
         {
           id: 'ocr',
           label: '本地 OCR',
-          cmd: '$ CapGo.com ocr --image cap_01.png --json',
+          cmd: '$ Mica.com ocr --image cap_01.png --json',
           json: '{\n  "ok": true,\n  "engine": "pp-ocrv6",\n  "lines": 12,\n  "elapsed_ms": 48\n}',
         },
         {
           id: 'scroll',
           label: '后台长截图',
-          cmd: '$ CapGo.com scroll --window active --out docs.png --json',
+          cmd: '$ Mica.com scroll --window active --out docs.png --json',
           json: '{\n  "ok": true,\n  "frames": 5,\n  "width": 960,\n  "height": 3840\n}',
         },
         {
           id: 'windows',
           label: '窗口枚举',
-          cmd: '$ CapGo.com windows --json',
-          json: '{\n  "ok": true,\n  "count": 4,\n  "active": "CapGo Studio"\n}',
+          cmd: '$ Mica.com windows --json',
+          json: '{\n  "ok": true,\n  "count": 4,\n  "active": "Mica Studio"\n}',
         },
       ],
     },
@@ -257,7 +257,7 @@ export const DICT = {
       allReleases: '查看全部 Releases 与 SHA-256 校验 ↗',
     },
     footer: {
-      copy: '© 2026 CapGo · 基于 C11 + x86-64 汇编构建 · MIT License',
+      copy: '© 2026 Mica · 基于 C11 + x86-64 汇编构建 · MIT License',
       features: '功能清单',
       changelog: '更新日志',
       translateDoc: '翻译指南',
@@ -267,7 +267,7 @@ export const DICT = {
   },
 
   en: {
-    docTitle: 'CapGo {tag} — Instant Capture. Native Craft. | Windows Screenshot, Pin Shelf, OCR & AI Agent',
+    docTitle: 'Mica {tag} — Instant Capture. Native Craft. | Windows Screenshot, Pin Shelf, OCR & AI Agent',
     docDesc: 'Ultra-lightweight native Windows 10/11 screenshot, top Pin Shelf, screen recording, local PP-OCRv6 translation, and AI Agent vision tool in C11 & x86-64 assembly.',
     nav: {
       features: 'Annotate & Pin',
@@ -291,7 +291,7 @@ export const DICT = {
         { val: '< 2 ms', label: 'DXGI Zero-Copy' },
         { val: '100%', label: 'MIT & Offline Ready' },
       ],
-      studioTitle: 'CapGo Studio · Windows 11',
+      studioTitle: 'Mica Studio · Windows 11',
       previewTabs: [
         { id: 'capture', label: 'Annotate', kbd: 'F1' },
         { id: 'shelf', label: 'Pin Shelf', kbd: 'Alt+F3' },
@@ -306,7 +306,7 @@ export const DICT = {
       shelfPreviewNote: 'Click any thumbnail to preview — drag straight out as a PNG file',
       cliLeftTitle: 'Auto Chat Redaction',
       cliStatus: 'Redacted 2 avatars & phone number',
-      cliRightTitle: 'CapGo.com --json',
+      cliRightTitle: 'Mica.com --json',
     },
     secCapture: {
       eyebrow: '01 / CAPTURE & PIN',
@@ -371,9 +371,9 @@ export const DICT = {
       shelfTitle: 'Top Pin Shelf',
       dragHint: 'Click cards to preview · Drag PNG straight out',
       cards: [
-        { id: 'spec', title: 'UI Spec Card', size: '420 × 260', tag: 'PNG', previewHead: 'CapGo Spacing Tokens', previewSub: '8px Radius · 24px Grid · #2563EB' },
-        { id: 'log', title: 'Build Output', size: '680 × 310', tag: 'PNG', previewHead: 'CapGo.exe Built', previewSub: '1,015,808 bytes · Zero CRT' },
-        { id: 'color', title: 'Brand Palette', size: '320 × 220', tag: 'HEX', previewHead: 'CapGo Color Tokens', previewSub: '#2563EB · #0F172A · #F5F5F7' },
+        { id: 'spec', title: 'UI Spec Card', size: '420 × 260', tag: 'PNG', previewHead: 'Mica Spacing Tokens', previewSub: '8px Radius · 24px Grid · #2563EB' },
+        { id: 'log', title: 'Build Output', size: '680 × 310', tag: 'PNG', previewHead: 'Mica.exe Built', previewSub: '1,015,808 bytes · Zero CRT' },
+        { id: 'color', title: 'Brand Palette', size: '320 × 220', tag: 'HEX', previewHead: 'Mica Color Tokens', previewSub: '#2563EB · #0F172A · #F5F5F7' },
       ],
     },
     scroll: {
@@ -384,13 +384,13 @@ export const DICT = {
       btnDown: 'Scroll +1 Frame',
       btnUp: 'Trim -1 Frame',
       seamPill: '0px Seam Offset',
-      docHead: 'CapGo Release Notes',
+      docHead: 'Mica Release Notes',
       frames: [
         '1. DXGI zero-copy capture with mixed-DPI & GDI fallback',
         '2. Top Pin Shelf with instant hover preview & PNG drag-out',
         '3. Freehand mosaic brush with wheel sizing & undo history',
         '4. PP-OCRv6 tilted & vertical local OCR translation',
-        '5. CapGo.com headless CLI outputting structured JSON',
+        '5. Mica.com headless CLI outputting structured JSON',
       ],
     },
     recordRuler: {
@@ -449,40 +449,40 @@ export const DICT = {
       },
     },
     agent: {
-      eyebrow: '07 / AI AGENT & CAPGO.COM CLI',
-      pill: 'AI AGENT READY · CAPGO.COM CLI',
+      eyebrow: '07 / AI AGENT & MICA.COM CLI',
+      pill: 'AI AGENT READY · MICA.COM CLI',
       title: 'Built for Your Hands, Supercharged for Your AI Agent',
       desc: 'Headless CLI delivers window enumeration, non-intrusive background scroll capture, auto privacy redaction, and local PP-OCRv6 bounding boxes in clean JSON. Configure PATH and offline SKILL.md right from Preferences.',
       copySkill: 'Copy Skill Install Command',
       copiedSkill: 'Copied ✓',
-      switch1Title: 'Add CapGo.com to User PATH',
-      switch1Sub: 'Invoke CapGo directly from shells & agents',
+      switch1Title: 'Add Mica.com to User PATH',
+      switch1Sub: 'Invoke Mica directly from shells & agents',
       switch2Title: 'Allow Headless CLI Capture',
       switch2Sub: 'Enable silent capture, redaction & OCR',
       cmds: [
         {
           id: 'capture',
           label: 'Privacy Shot',
-          cmd: '$ CapGo.com capture --window active --privacy --temp --json',
+          cmd: '$ Mica.com capture --window active --privacy --temp --json',
           json: '{\n  "ok": true,\n  "width": 1440,\n  "height": 810,\n  "masked": 6,\n  "path": "C:\\\\Temp\\\\cap_01.png"\n}',
         },
         {
           id: 'ocr',
           label: 'Local OCR',
-          cmd: '$ CapGo.com ocr --image cap_01.png --json',
+          cmd: '$ Mica.com ocr --image cap_01.png --json',
           json: '{\n  "ok": true,\n  "engine": "pp-ocrv6",\n  "lines": 12,\n  "elapsed_ms": 48\n}',
         },
         {
           id: 'scroll',
           label: 'Scroll Stitch',
-          cmd: '$ CapGo.com scroll --window active --out docs.png --json',
+          cmd: '$ Mica.com scroll --window active --out docs.png --json',
           json: '{\n  "ok": true,\n  "frames": 5,\n  "width": 960,\n  "height": 3840\n}',
         },
         {
           id: 'windows',
           label: 'Windows List',
-          cmd: '$ CapGo.com windows --json',
-          json: '{\n  "ok": true,\n  "count": 4,\n  "active": "CapGo Studio"\n}',
+          cmd: '$ Mica.com windows --json',
+          json: '{\n  "ok": true,\n  "count": 4,\n  "active": "Mica Studio"\n}',
         },
       ],
     },
@@ -522,7 +522,7 @@ export const DICT = {
       allReleases: 'All Releases & SHA-256 Checksums ↗',
     },
     footer: {
-      copy: '© 2026 CapGo · Built with C11 & x86-64 Assembly · MIT License',
+      copy: '© 2026 Mica · Built with C11 & x86-64 Assembly · MIT License',
       features: 'Features',
       changelog: 'Changelog',
       translateDoc: 'Translation Guide',

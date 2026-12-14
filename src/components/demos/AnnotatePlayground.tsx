@@ -110,7 +110,7 @@ export default function AnnotatePlayground({ lang }: Props) {
                 borderColor: 'var(--brand)',
               }}
             >
-              {/* Signature CapGo Corner Viewfinder Brackets */}
+              {/* Signature Mica Corner Viewfinder Brackets */}
               <span className="pointer-events-none absolute -top-px -left-px w-3.5 h-3.5 border-t-2 border-l-2 border-[var(--brand)] rounded-tl-md" />
               <span className="pointer-events-none absolute -top-px -right-px w-3.5 h-3.5 border-t-2 border-r-2 border-[var(--brand)] rounded-tr-md" />
               <span className="pointer-events-none absolute -bottom-px -left-px w-3.5 h-3.5 border-b-2 border-l-2 border-[var(--brand)] rounded-bl-md" />

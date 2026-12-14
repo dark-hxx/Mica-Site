@@ -16,7 +16,7 @@ export default function AgentCliLab({ lang }: Props) {
   const activeCmd = t.cmds[cmdIdx] || t.cmds[0];
 
   const copySkill = () => {
-    const str = 'npx skills add dark-hxx/CapGo -g';
+    const str = 'npx skills add dark-hxx/Mica -g';
     if (navigator.clipboard) navigator.clipboard.writeText(str).catch(() => {});
     setCopiedSkill(true);
     window.setTimeout(() => setCopiedSkill(false), 1600);
@@ -62,7 +62,7 @@ export default function AgentCliLab({ lang }: Props) {
               {/* Copy npx skills command */}
               <div className="mt-4 rounded-xl bg-slate-950 border border-slate-800 px-3.5 py-2.5 flex items-center justify-between gap-3">
                 <code className="font-mono-code text-xs sm:text-[13px] text-sky-300 overflow-x-auto whitespace-nowrap">
-                  $ npx skills add dark-hxx/CapGo -g
+                  $ npx skills add dark-hxx/Mica -g
                 </code>
                 <button
                   type="button"
@@ -96,7 +96,7 @@ export default function AgentCliLab({ lang }: Props) {
                     <span className="w-2.5 h-2.5 rounded-full bg-amber-400" />
                     <span className="w-2.5 h-2.5 rounded-full bg-emerald-400" />
                   </div>
-                  <span>Windows Terminal · CapGo.com</span>
+                  <span>Windows Terminal · Mica.com</span>
                   <span className="text-sky-400">--json</span>
                 </div>
                 <div className="p-4 font-mono-code text-xs leading-relaxed overflow-x-auto">
@@ -110,7 +110,7 @@ export default function AgentCliLab({ lang }: Props) {
                 <div className="flex items-center justify-between mb-3">
                   <div className="flex items-center gap-2 text-xs font-bold">
                     <img src="/logo.svg" alt="" className="w-4 h-4 rounded-xs" />
-                    <span>CapGo · AI Agent</span>
+                    <span>Mica · AI Agent</span>
                   </div>
                   <span className="font-mono-code text-[10.5px] px-2 py-0.5 rounded bg-blue-50 text-blue-600 font-semibold">
                     SKILL.md
